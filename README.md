@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8E2DE2&height=190&section=header&text=Welcome%20to%20Nahyara's%20GitHub&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=De%20pipetas%20pra%20pipelines%20%F0%9F%94%AC%E2%9E%A1%EF%B8%8F%F0%9F%92%BB&descAlignY=58&descSize=18"/></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8E2DE2&height=190&section=header&text=Nahyara%20Miranda&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=De%20pipetas%20pra%20pipelines%20%F0%9F%94%AC%E2%9E%A1%EF%B8%8F%F0%9F%92%BB&descAlignY=58&descSize=18"/></p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=560&lines=Bi%C3%B3loga+%2B+Engenheira+de+dados+em+forma%C3%A7%C3%A3o;De+cultura+de+fungos+pra+cultura+de+dados;SQL%2C+Python+e+bastante+caf%C3%A9;Rumo+a+Data+Engineering+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
