@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8E2DE2&height=190&section=header&text=Nahyara%20Miranda&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=De%20pipetas%20pra%20pipelines%20%F0%9F%94%AC%E2%9E%A1%EF%B8%8F%F0%9F%92%BB&descAlignY=58&descSize=18"/></p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=560&lines=Bi%C3%B3loga+%2B+Engenheira+de+dados+em+forma%C3%A7%C3%A3o;De+cultura+de+fungos+pra+cultura+de+dados;SQL%2C+Python+e+bastante+caf%C3%A9;Rumo+a+Data+Engineering+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=560&lines=Bi%C3%B3loga+%2B+Engenheira+de+dados+em+forma%C3%A7%C3%A3o;De+cultura+de+fungos+pra+cultura+de+dados;SQL%2C+Python%2C+ETL+e+IA;Rumo+a+Data+Engineering+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 <h3 align="center">🔗 Conecte-se comigo</h3>
 <p align="center">
@@ -16,7 +16,8 @@
 - 🔁 Estou migrando de carreira pra tecnologia e dados, usando o rigor científico como diferencial
 - 🎯 Meu norte é **Data Engineering**, com Análise de Dados e desenvolvimento Python como trilhas paralelas
 - 🍕 Além de código, atualmente trabalho em uma pizzaria — que, convenientemente, virou minha fonte de dados favorita pra testar tudo que aprendo
-- 🌱 Atualmente cursando **ADS na UNINTER**, trilha fullstack Python no **SENAC (Jovem Programador)** e o programa de análise de dados com Python da **SCTEC**
+- 🌱 Atualmente cursando **ADS na UNINTER**
+- ✅ Recentemente concluí a trilha fullstack Python no **SENAC (Jovem Programador)** e o programa de análise de dados com Python do **SCTEC/SENAI**
 - 👩‍💻 Buscando meu primeiro estágio em tecnologia
 
 <h3 align="center">🛠️ Tecnologias</h3>
@@ -34,16 +35,13 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
 ### 🚀 Projetos em destaque
-- **🧳 pipeline-viagens-transparencia** — Pipeline ETL (Medallion Architecture) da base de Viagens a Serviço do Portal da Transparência, com Python + PostgreSQL
-- **🧫 BioCalc** — Calculadora microbiológica em Python: médias, desvio padrão, curvas de crescimento e comparação entre grupos
-- **📊 Miniprojeto_NahyaraMiranda_Analise_de_Dados_T1** — Mini-projeto avaliativo de Análise de Dados da SCTEC (Turma 1), em Python
+- **🏛️ [analise-compras-publicas-pncp](https://github.com/nayhmiranda/analise-compras-publicas-pncp)** — Esteira de dados ponta a ponta sobre contratações públicas federais: limpeza em Python/pandas, modelo estrela em PostgreSQL e dashboard em Power BI (10 páginas, 22 medidas DAX)
+- **🧳 [pipeline-viagens-transparencia](https://github.com/nayhmiranda/pipeline-viagens-transparencia)** — Pipeline ETL em arquitetura Medallion (Raw, Silver, Gold) com Python e PostgreSQL, sobre 341 mil viagens e 607 mil pagamentos do Portal da Transparência
+- **📈 [projeto-ia-dados-risco-credito](https://github.com/nayhmiranda/projeto-ia-dados-risco-credito)** — Machine Learning para prever inadimplência (scikit-learn), servido por uma API REST com FastAPI e Pydantic
+- **📊 [Miniprojeto_NahyaraMiranda_Analise_de_Dados_T1](https://github.com/nayhmiranda/Miniprojeto_NahyaraMiranda_Analise_de_Dados_T1)** — Análise exploratória e limpeza de uma base de varejo com 830 mil registros, em Python e Pandas
 
 ### 📊 Estatísticas
 
